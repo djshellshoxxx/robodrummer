@@ -1,5 +1,11 @@
 # RoboDrummer
 
+<!-- CDL brand -->
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="cdl-mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL_BRANDING.md)
+<!-- /CDL brand -->
+
 RoboDrummer is a real-time adaptive virtual drummer designed to jam with a single live guitarist.
 
 The intended product is a VST3/CLAP/AU instrument plus a standalone application. The current build guide covers VST3, CLAP and Standalone targets; AU remains a target rather than a verified deliverable. It can either lead at a fixed/host tempo, follow a guitarist's changing tempo and beat, or operate in a hybrid mode where the drummer provides stability while allowing the guitarist to push and pull the time.

@@ -15,3 +15,7 @@
 9. Merge only passing reviewed work; use short-lived branches and preserve others' work. Do not force-push or silently alter approved methods.
 
 **Modular design applies to all future work immediately. Converting legacy code is progressive, test-backed and reversible.**
+
+## Circuit Drift Labs branding
+
+Follow [CDL_BRANDING.md](CDL_BRANDING.md) for all new or updated user-facing pages. Preserve the local official logo, shared theme and visible CDL homepage link; keep project names, licensing and functionality intact. Include local brand assets in published builds and existing offline caches. Do not introduce remote font, logo or script dependencies for branding.
